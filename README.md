@@ -22,7 +22,7 @@
 
 
 
-### 不同名作的抽数分布
+### 不同命座的抽数分布
 
 #### 幸运扇形图
 
@@ -74,6 +74,8 @@
 
 ### 长期欧非演变
 
+> 全部图像见 [character/long-term/](character/long-term/)。
+
 500 个 UP 的累计抽数分位区间，随 UP 数收敛。
 
 （1）完整图
@@ -94,6 +96,8 @@
 
 #### 某限定数下常驻数量分布
 
+> 全部图像见 [character/std/std-dist/](character/std/std-dist/)。
+
 满命（7 UP）时歪出常驻数量的概率分布。
 
 <img src="character/std/std-dist/n_up=7/n7-k0.png" width="720" alt="n_std bar n=7 k=0">
@@ -110,17 +114,21 @@
 
 #### 某限定数 + 常驻数的抽数分布
 
+> 全部图像见 [character/std/pulls-dist/](character/std/pulls-dist/)。
+
 （1）PDF
 
 <img src="character/std/pulls-dist/pdf/n7/k0.png" alt="k0" style="zoom:50%;" />
 
 （2）CDF
 
-![s0-k0](character/std/pulls-dist/cdf/n7/s0-k0.png)
+<img src="character/std/pulls-dist/cdf/n7/s0-k0.png" alt="s0-k0" style="zoom:50%;" />
 
 
 
 ## 武器池
+
+> 全部图像见 [weapon/](weapon/)。
 
 ### 定轨 CDF
 
@@ -128,10 +136,28 @@
 
 <img src="weapon/cdf-gold1.png" width="720" alt="Weapon CDF gold 1">
 
+### 出金 PDF 与目标 UP 分布
+
+出金概率密度函数与定轨武器所需金数的分布。
+
+（1）出金 PDF
+
+<img src="weapon/pdf.png" alt="weapon pdf" style="zoom:50%;" />
+
+（2）定轨武器 UP 数分布
+
+<img src="weapon/target-one-up.png" alt="weapon target one up" style="zoom:50%;" />
+
 ## 十连多金概率
+
+> 全部图像见 [multi-gold/](multi-gold/)。
 
 一次十连中出现多金的概率（角色池/武器池）。
 
+（1）角色池 2 金
+
 <img src="multi-gold/character-2gold.png" width="600" alt="Multi gold character">
 
-武器池的十连多金见
+（2）武器池 2 金
+
+<img src="multi-gold/weapon-2gold.png" width="600" alt="Multi gold weapon">
