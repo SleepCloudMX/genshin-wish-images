@@ -174,7 +174,13 @@
 
 ### 速度对比 (Task 1 — n_up → pulls)
 
-五种角色池求解方案的耗时对比。dp-pulls O(n²m²) 仅用于基线，dp-path O(2ⁿ) 在小 n 最快，dp-golds O(n²m) 在 n>6 全面领先。
+五种角色池求解方案的耗时对比。
+
+dp-pulls O(n²m²) 仅用作基线对比，dp-golds O(n²m) 在精确计算的方法中全面领先。CLT 为近似计算。
+
+各自实验 100 次（特例：dp-pulls 和超过 100 的 dp-state 使用 20 次），去尾 20% 计算平均时间和时间误差（阴影）。
+
+dp-path 使用 y = e^{a x + b} + c 进行拟合，只绘制 ≥ 7 的拟合曲线（< 7 误差大，无意义），dp-state 和 dp-golds 使用 10 之后的数据线性拟合，dp-pulls 和 CLT 使用全量数据线性拟合。拟合曲线使用同色虚线绘制。最后一个点标注斜率或复杂度。
 
 （1）全方法对比
 
@@ -202,13 +208,13 @@ CLT 混合矩方法与精确解（dp-golds）的误差，随 n_up 增大快速�
 
 ### 条件抽数分布 (Task 2 — n_up, n_std → pulls)
 
-给定常驻数量的条件下抽数分布，dp-path vs dp-golds 速度对比。
+给定常驻数量的条件下抽数分布，dp-path vs dp-golds 速度对比。dp-path O(2ⁿ) 在小 n 最快，dp-golds O(n²m) 在 n≥6 全面领先。
 
 <img src="analysis/task2-n_up-n_std-to-pulls/speed.png" width="720" alt="Task 2 speed">
 
 ### 常驻角色数分布 (Task 3 — n_up → n_std)
 
-歪出常驻数量的概率分布，dp-path vs dp-golds 速度对比。
+歪出常驻数量的概率分布，dp-path vs dp-golds 速度对比。dp-path O(2ⁿ) 在小 n 最快，dp-golds O(n²m) 在 n≥7 全面领先。
 
 （1）速度对比
 
