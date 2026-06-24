@@ -160,10 +160,66 @@
 
 一次十连中出现多金的概率（角色池/武器池）。
 
-（1）角色池 2 金
+### 角色池多金
 
 <img src="multi-gold/character-2gold.png" width="600" alt="Multi gold character">
 
-（2）武器池 2 金
+### 武器池多金
 
 <img src="multi-gold/weapon-2gold.png" width="600" alt="Multi gold weapon">
+
+## 算法验证
+
+> 全部图像见 [analysis/](analysis/)。算法原理与实验数据见 [docs/algorithms.md](https://github.com/SleepCloud/genshin-wish/blob/main/docs/algorithms.md)。
+
+### 速度对比 (Task 1 — n_up → pulls)
+
+五种角色池求解方案的耗时对比。dp-pulls O(n²m²) 仅用于基线，dp-path O(2ⁿ) 在小 n 最快，dp-golds O(n²m) 在 n>6 全面领先。
+
+（1）全方法对比
+
+<img src="analysis/task1-n_up-to-pulls/speed.png" width="720" alt="Speed comparison">
+
+（2）dp-golds / dp-state 细节
+
+<img src="analysis/task1-n_up-to-pulls/speed-detail.png" alt="Speed detail" style="zoom:50%;" />
+
+### CLT 近似精度 (Task 1)
+
+CLT 混合矩方法与精确解（dp-golds）的误差，随 n_up 增大快速收敛。n=500 时相对误差约 0.001%。
+
+（1）绝对误差
+
+<img src="analysis/task1-n_up-to-pulls/accuracy-clt-abs/late.png" alt="CLT absolute error late" style="zoom:50%;" />
+
+（2）相对误差
+
+<img src="analysis/task1-n_up-to-pulls/accuracy-clt-rel/late.png" alt="CLT relative error late" style="zoom:50%;" />
+
+（3）按 n_up 细分
+
+<img src="analysis/task1-n_up-to-pulls/accuracy-clt-abs-per-n_up/late.png" alt="CLT error per n_up" style="zoom:50%;" />
+
+### 条件抽数分布 (Task 2 — n_up, n_std → pulls)
+
+给定常驻数量的条件下抽数分布，dp-path vs dp-golds 速度对比。
+
+<img src="analysis/task2-n_up-n_std-to-pulls/speed.png" width="720" alt="Task 2 speed">
+
+### 常驻角色数分布 (Task 3 — n_up → n_std)
+
+歪出常驻数量的概率分布，dp-path vs dp-golds 速度对比。
+
+（1）速度对比
+
+<img src="analysis/task3-n_up-to-n_std/speed.png" width="720" alt="Task 3 speed">
+
+（2）n=20 分布示例
+
+<img src="analysis/task3-n_up-to-n_std/distribution-n20.png" alt="Distribution n=20" style="zoom:50%;" />
+
+### 已废弃
+
+以下目录为旧版分析，保留图像但不再更新：
+
+> [analysis/clt-error/](analysis/clt-error/) · [analysis/solver-compare/](analysis/solver-compare/) · [analysis/up_dist_methods/](analysis/up_dist_methods/)
