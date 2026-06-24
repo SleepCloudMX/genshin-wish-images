@@ -22,7 +22,7 @@
 
 
 
-### 不同命座的抽数分布
+### 每命座抽数分布
 
 #### 幸运扇形图
 
@@ -144,6 +144,22 @@
 
 
 
+### 捕获明光次数分布
+
+> 全部图像见 [character/radiance/](character/radiance/)。
+
+获得 n_up 个 UP 过程中触发捕获明光的次数分布。横轴 = 明光次数，纵轴 = 概率，颜色 = k_miss。
+
+（1）n_up=7 热力图
+
+<img src="character/radiance/n_up=7/heatmap.png" width="600" alt="Radiance heatmap n=7">
+
+（2）n_up=100 柱状图
+
+<img src="character/radiance/n_up=100/n100-k0.png" alt="Radiance bar n=100" style="zoom:50%;" />
+
+
+
 ## 武器池
 
 > 全部图像见 [weapon/](weapon/)。
@@ -165,6 +181,20 @@
 （2）定轨武器 UP 数分布
 
 <img src="weapon/target-one-up.png" alt="weapon target one up" style="zoom:50%;" />
+
+## 角色+武器联合
+
+> 全部图像见 [joint/](joint/)。
+
+角色池与武器池独立卷积的联合抽数分布。`a+b` 表示 C_a + W_b。
+
+（1）6+5 分位点表
+
+<img src="joint/6+5/6+5-heatmap.png" width="720" alt="Joint heatmap 6+5">
+
+（2）6+5 CDF (连歪 0)
+
+<img src="joint/6+5/6+5,miss=0.png" alt="Joint CDF 6+5 miss=0" style="zoom:50%;" />
 
 ## 十连多金概率
 
