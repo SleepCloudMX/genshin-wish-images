@@ -1,6 +1,6 @@
 <h1 align="left">genshin-wish 图表</h1>
 
-> [genshin-wish](https://github.com/SleepCloud/genshin-wish) 生成的全部图表。所有图像由解析计算（非蒙特卡洛）生成，展示原神抽卡的概率分布。
+> [genshin-wish](https://github.com/SleepCloudMX/genshin-wish) 生成的全部图表。所有图像由解析计算（非蒙特卡洛）生成，展示原神抽卡的概率分布。
 
 [TOC]
 
@@ -170,7 +170,7 @@
 
 ## 算法验证
 
-> 全部图像见 [analysis/](analysis/)。算法原理与实验数据见 [docs/algorithms.md](https://github.com/SleepCloud/genshin-wish/blob/main/docs/algorithms.md)。
+> 全部图像见 [analysis/](analysis/)。算法原理与实验数据见 [docs/algorithms.md](https://github.com/SleepCloudMX/genshin-wish/blob/main/docs/algorithms.md)。
 
 ### 速度对比 (Task 1 — n_up → pulls)
 
