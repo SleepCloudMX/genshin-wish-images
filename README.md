@@ -48,6 +48,8 @@
 
 #### 限定数分布
 
+> 全部图像见 [character/rolls2gold/stack/](character/rolls2gold/stack/) 和 [character/rolls2gold/multi-cdf/](character/rolls2gold/multi-cdf/)。
+
 以下两张图的含义本质上是相同的。
 
 （1）某个抽数对应的垂线上，颜色的长度对应持有 UP 数的概率。
@@ -61,6 +63,8 @@
 
 
 #### 限定数期望
+
+> 全部图像见 [character/rolls2gold/staircase/](character/rolls2gold/staircase/)。
 
 （1）稳态下抽数对应的 UP 数
 
@@ -103,6 +107,8 @@
 <img src="character/std/std-dist/n_up=7/n7-k0.png" width="720" alt="n_std bar n=7 k=0">
 
 #### 全局热力图
+
+> 全部图像见 [character/std/std-dist/heatmap/](character/std/std-dist/heatmap/)。
 
 （1）行 = n_up，列 = n_std，颜色 = 概率。
 
