@@ -27,6 +27,8 @@
 #### 幸运扇形图
 
 > 全部图像（非稳态情况）见 [character/fan-5interval/](character/fan-5interval/) 或 [character/fan-3interval/](character/fan-3interval/)。
+>
+> 与 [长期欧非演变](# 长期欧非演变) 的区别在于，起点不必为 k_miss = 0，更适合单角色的概率可视化。
 
 平均每 UP 消耗的欧非区间分布，区间越宽越欧/非。
 
@@ -78,7 +80,9 @@
 
 ### 长期欧非演变
 
-> 全部图像见 [character/long-term/](character/long-term/)。
+#### 5.0 之后（含捕获明光）
+
+> 全部图像见 [character/long-term/N1=0,N2=500](character/long-term/N1=0,N2=500)。
 
 500 个 UP 的累计抽数分位区间，随 UP 数收敛。
 
@@ -93,6 +97,14 @@
 （3）101 - 200 限定
 
 <img src="character/long-term/N1=0,N2=500/200.png" alt="200" style="zoom:50%;" />
+
+
+
+#### 5.0 之前（不含捕获明光）
+
+> 全部图像见 [character/long-term/N1=500,N2=0](character/long-term/N1=500,N2=0)。
+
+<img src="character/long-term/N1=500,N2=0/100.png" alt="100" style="zoom:50%;" />
 
 
 
