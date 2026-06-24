@@ -23,6 +23,8 @@ output/
 
 图片不需要版本控制，体积过大时直接重建即可。`local-docs/` 不受影响。
 
+> **仅限人工执行**，agent/AI 不得运行以下命令。
+
 ```bash
 rm -rf .git && git init && git add -A && git commit -m "init"
 git remote add origin <url> && git push -f
