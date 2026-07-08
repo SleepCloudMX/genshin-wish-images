@@ -212,42 +212,35 @@
 
 ## CLI 单图绘制
 
-> 全部图像见 [cli-examples/](cli-examples/)。由 `output/cli_examples.sh` 生成，展示 `genshin-wish plot` 各子命令的代表性输出。
+> 全部图像见 [cli-examples/](cli-examples/)。由 `output/cli_examples.sh` 生成，展示 `genshin-wish plot` 各子命令的代表性输出。CDF、PDF、扇形图、n_std、武器 CDF、联合 CDF、捕获明光柱状图等类型前文已有完整示例，此处仅展示 CLI 独有的图。
 
 ### 角色池
 
-角色池 CDF 与 PDF。
+#### 扇形图叠加玩家记录
 
-<img src="cli-examples/cdf-n7-loss0-pity0.png" width="720" alt="char-cdf">
+`--pulls-seq` 叠加个人绿色曲线，n_up 自动从序列长度推断。
 
-幸运扇形图（5 区间）与叠加个人抽卡记录（n_up 自动推断）。
+<img src="cli-examples/fan-n11-loss0-pity0-i5-player.png" width="720" alt="char-fan player">
 
-<img src="cli-examples/fan-n7-loss0-pity0-i5.png" width="720" alt="char-fan">
+#### 百分位对照图
 
-个人抽卡百分位对照图。"比百分之多少的玩家非"。
+Y 轴 = "比百分之多少的玩家非"，直观展示个人记录在各 UP 所处的欧非位置。
 
 <img src="cli-examples/player-luck-n11-loss0-pity0.png" width="720" alt="player-luck">
 
-常驻角色数分布（左）与条件抽数分布（右）。
+#### 捕获明光序列分布
 
-<img src="cli-examples/nstd-bar-n7-loss0.png" width="360" alt="nstd-bar">
-<img src="cli-examples/nstd-pdf-n7-s2-loss0.png" width="360" alt="nstd-pdf">
+给定具体 win/loss 序列（1=win, 2=loss）的明光触发次数分布。
 
-捕获明光次数分布（n_up=100）。
-
-<img src="cli-examples/radiance-bar-n100-loss0.png" width="600" alt="radiance-bar">
+<img src="cli-examples/radiance-seq-1-2-2-1-2-2-1-1-1-2.png" width="600" alt="radiance-seq">
 
 ### 武器池
 
-定轨武器 CDF。
-
-<img src="cli-examples/weapon-cdf-a1-pity0-ep0.png" width="720" alt="weapon-cdf">
+> 定轨 CDF 见 [cli-examples/weapon-cdf-a1-pity0-ep0.png](cli-examples/weapon-cdf-a1-pity0-ep0.png)，前文武器池一节已有类似示例。
 
 ### 角色+武器联合
 
-C2 + R1 联合 CDF。
-
-<img src="cli-examples/joint-cdf-c3-w1.png" width="720" alt="joint-cdf">
+> 联合 CDF 见 [cli-examples/joint-cdf-c3-w1.png](cli-examples/joint-cdf-c3-w1.png)，前文联合一节已有类似示例。
 
 ## 算法验证
 
