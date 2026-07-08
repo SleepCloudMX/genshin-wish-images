@@ -18,7 +18,7 @@
 
 #### 常用分位数表格
 
-<img src="character/cdf/n=7/n=7-heatmap.png" alt="n=7-heatmap" style="zoom:50%;" />
+<img src="character/cdf/n=7/n=7-heatmap.png" width="600" alt="n=7-heatmap">
 
 
 
@@ -60,7 +60,7 @@
 
 （2）至少获得某限定数的 CDF
 
-<img src="character/rolls2gold/multi-cdf/stable.png" alt="stable" style="zoom:50%;" />
+<img src="character/rolls2gold/multi-cdf/stable.png" width="720" alt="stable">
 
 
 
@@ -70,11 +70,11 @@
 
 （1）稳态下抽数对应的 UP 数
 
-<img src="character/rolls2gold/staircase/stable.png" alt="stable" style="zoom:50%;" />
+<img src="character/rolls2gold/staircase/stable.png" width="720" alt="stable">
 
 （2）已连歪 0 次时，抽到满命就停滞，抽数对应的期望限定数
 
-<img src="character/rolls2gold/staircase/miss0.png" alt="miss0" style="zoom:50%;" />
+<img src="character/rolls2gold/staircase/miss0.png" width="720" alt="miss0">
 
 
 
@@ -92,11 +92,11 @@
 
 （2）前 100 限定
 
-<img src="character/long-term/N1=0,N2=500/100.png" alt="100" style="zoom:50%;" />
+<img src="character/long-term/N1=0,N2=500/100.png" width="720" alt="100">
 
 （3）101 - 200 限定
 
-<img src="character/long-term/N1=0,N2=500/200.png" alt="200" style="zoom:50%;" />
+<img src="character/long-term/N1=0,N2=500/200.png" width="720" alt="200">
 
 
 
@@ -104,7 +104,7 @@
 
 > 全部图像见 [character/long-term/N1=500,N2=0](character/long-term/N1=500,N2=0)。
 
-<img src="character/long-term/N1=500,N2=0/100.png" alt="100" style="zoom:50%;" />
+<img src="character/long-term/N1=500,N2=0/100.png" width="720" alt="100">
 
 
 
@@ -128,7 +128,7 @@
 
 （2）列 = 不同捕获明光状态
 
-<img src="character/std/std-dist/n_up=7/heatmap.png" alt="heatmap" style="zoom:50%;" />
+<img src="character/std/std-dist/n_up=7/heatmap.png" width="600" alt="heatmap">
 
 #### 某限定数 + 常驻数的抽数分布
 
@@ -136,11 +136,11 @@
 
 （1）PDF
 
-<img src="character/std/pulls-dist/pdf/n7/k0.png" alt="k0" style="zoom:50%;" />
+<img src="character/std/pulls-dist/pdf/n7/k0.png" width="720" alt="k0">
 
 （2）CDF
 
-<img src="character/std/pulls-dist/cdf/n7/s0-k0.png" alt="s0-k0" style="zoom:50%;" />
+<img src="character/std/pulls-dist/cdf/n7/s0-k0.png" width="720" alt="s0-k0">
 
 
 
@@ -156,7 +156,7 @@
 
 （2）n_up=100 柱状图
 
-<img src="character/radiance/n_up=100/n100-k0.png" alt="Radiance bar n=100" style="zoom:50%;" />
+<img src="character/radiance/n_up=100/n100-k0.png" width="720" alt="Radiance bar n=100">
 
 
 
@@ -176,11 +176,11 @@
 
 （1）出金 PDF
 
-<img src="weapon/pdf.png" alt="weapon pdf" style="zoom:50%;" />
+<img src="weapon/pdf.png" width="720" alt="weapon pdf">
 
 （2）定轨武器 UP 数分布
 
-<img src="weapon/target-one-up.png" alt="weapon target one up" style="zoom:50%;" />
+<img src="weapon/target-one-up.png" width="720" alt="weapon target one up">
 
 ## 角色+武器联合
 
@@ -194,7 +194,7 @@
 
 （2）6+5 CDF (连歪 0)
 
-<img src="joint/6+5/6+5,miss=0.png" alt="Joint CDF 6+5 miss=0" style="zoom:50%;" />
+<img src="joint/6+5/6+5,miss=0.png" width="720" alt="Joint CDF 6+5 miss=0">
 
 ## 十连多金概率
 
@@ -262,7 +262,7 @@ dp-path 使用 y = e^{a x + b} + c 进行拟合，只绘制 ≥ 7 的拟合曲�
 
 （2）dp-golds / dp-state 细节
 
-<img src="analysis/task1-n_up-to-pulls/speed-detail.png" alt="Speed detail" style="zoom:50%;" />
+<img src="analysis/task1-n_up-to-pulls/speed-detail.png" width="600" alt="Speed detail">
 
 ### CLT 近似精度 (Task 1)
 
@@ -270,15 +270,15 @@ CLT 混合矩方法与精确解（dp-golds）的误差，随 n_up 增大快速�
 
 （1）绝对误差
 
-<img src="analysis/task1-n_up-to-pulls/accuracy-clt-abs/late.png" alt="CLT absolute error late" style="zoom:50%;" />
+<img src="analysis/task1-n_up-to-pulls/accuracy-clt-abs/late.png" width="600" alt="CLT absolute error late">
 
 （2）相对误差
 
-<img src="analysis/task1-n_up-to-pulls/accuracy-clt-rel/late.png" alt="CLT relative error late" style="zoom:50%;" />
+<img src="analysis/task1-n_up-to-pulls/accuracy-clt-rel/late.png" width="600" alt="CLT relative error late">
 
 （3）按 n_up 细分
 
-<img src="analysis/task1-n_up-to-pulls/accuracy-clt-abs-per-n_up/late.png" alt="CLT error per n_up" style="zoom:50%;" />
+<img src="analysis/task1-n_up-to-pulls/accuracy-clt-abs-per-n_up/late.png" width="600" alt="CLT error per n_up">
 
 ### 条件抽数分布 (Task 2 — n_up, n_std → pulls)
 
@@ -296,7 +296,7 @@ CLT 混合矩方法与精确解（dp-golds）的误差，随 n_up 增大快速�
 
 （2）n=20 分布示例
 
-<img src="analysis/task3-n_up-to-n_std/distribution-n20.png" alt="Distribution n=20" style="zoom:50%;" />
+<img src="analysis/task3-n_up-to-n_std/distribution-n20.png" width="720" alt="Distribution n=20">
 
 ### 已废弃
 
