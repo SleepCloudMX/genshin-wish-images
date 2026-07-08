@@ -210,6 +210,45 @@
 
 <img src="multi-gold/weapon-2gold.png" width="600" alt="Multi gold weapon">
 
+## CLI 单图绘制
+
+> 全部图像见 [cli-examples/](cli-examples/)。由 `output/cli_examples.sh` 生成，展示 `genshin-wish plot` 各子命令的代表性输出。
+
+### 角色池
+
+角色池 CDF 与 PDF。
+
+<img src="cli-examples/cdf-n7-loss0-pity0.png" width="720" alt="char-cdf">
+
+幸运扇形图（5 区间）与叠加个人抽卡记录（n_up 自动推断）。
+
+<img src="cli-examples/fan-n7-loss0-pity0-i5.png" width="720" alt="char-fan">
+
+个人抽卡百分位对照图。"比百分之多少的玩家非"。
+
+<img src="cli-examples/player-luck-n11-loss0-pity0.png" width="720" alt="player-luck">
+
+常驻角色数分布（左）与条件抽数分布（右）。
+
+<img src="cli-examples/nstd-bar-n7-loss0.png" width="360" alt="nstd-bar">
+<img src="cli-examples/nstd-pdf-n7-s2-loss0.png" width="360" alt="nstd-pdf">
+
+捕获明光次数分布（n_up=100）。
+
+<img src="cli-examples/radiance-bar-n100-loss0.png" width="600" alt="radiance-bar">
+
+### 武器池
+
+定轨武器 CDF。
+
+<img src="cli-examples/weapon-cdf-a1-pity0-ep0.png" width="720" alt="weapon-cdf">
+
+### 角色+武器联合
+
+C2 + R1 联合 CDF。
+
+<img src="cli-examples/joint-cdf-c3-w1.png" width="720" alt="joint-cdf">
+
 ## 算法验证
 
 > 全部图像见 [analysis/](analysis/)。算法原理与实验数据见 [docs/algorithms.md](https://github.com/SleepCloudMX/genshin-wish/blob/main/docs/algorithms.md)。
