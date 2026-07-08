@@ -9,7 +9,10 @@ output/
   .git/           ← image repo（push 到 GitHub genshin-wish-images）
   .gitignore      ← 忽略 local-docs/, cli
   README.md       ← 自动生成，禁止手动编辑
-  local-docs/     ← 独立 git，仅本地，文档源 + copy.py
+  local-docs/     ← 独立 git，仅本地。编辑 local-README.md（../ 前缀），
+                     run_copy.sh 生成 README.md（去 ../、设只读），
+                     最后在 output/ 仓库只 commit README.md。
+                     本地源文件修改后在 local-docs/ 内单独 commit。
   character/ ...  ← 脚本生成的图像
 ```
 
